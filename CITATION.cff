@@ -1,0 +1,20 @@
+cff-version: "1.2.0"
+message: "If you use this code or its data, please cite the accompanying paper."
+title: "neural-network-dynamics-from-a-scalar-log"
+type: software
+authors:
+  - given-names: Nikolay
+    family-names: Karlov
+  - given-names: Alexey
+    family-names: Kravatskiy
+license: MIT
+preferred-citation:
+  type: unpublished
+  title: "What Can a Scalar Log of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?"
+  authors:
+    - given-names: Nikolay
+      family-names: Karlov
+    - given-names: Alexey
+      family-names: Kravatskiy
+  year: 2026
+  notes: "Accepted at the NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality."
