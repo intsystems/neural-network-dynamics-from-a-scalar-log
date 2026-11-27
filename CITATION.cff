@@ -10,7 +10,7 @@ authors:
 license: MIT
 preferred-citation:
   type: unpublished
-  title: "What Can a Scalar Log of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?"
+  title: "What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?"
   authors:
     - given-names: Nikolay
       family-names: Karlov

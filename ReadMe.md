@@ -1,4 +1,4 @@
-# What Can a Scalar Log of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?
+# What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?
 
 What can a record of loss, weight norm, or one neuron's activation reveal about a network's dynamics? The paper tests this question in recurrent generators, image classifiers, and a text variational autoencoder. It also evaluates whether scalar logs help select models or warn of training changes.
 
@@ -20,7 +20,7 @@ If you use this code or its data, please cite the paper accepted at the [NeurIPS
 ```bibtex
 @unpublished{karlov2026scalarlog,
   author = {Karlov, Nikolay and Kravatskiy, Alexey},
-  title  = {{What Can a Scalar Log of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?}},
+  title  = {{What Can a Time Series of Loss, Weight Norm, or Neuron Activation Reveal About a Neural Network?}},
   year   = {2026},
   note   = {Accepted at the NeurIPS 2026 Workshop on Neural Network Artifacts as a New Data Modality.}
 }
